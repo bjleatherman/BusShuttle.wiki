@@ -1,10 +1,10 @@
 This document is to show how to run and use a running application.
 
-### Run the application
+# Run the application
 * You can follow the steps in the [deployment document](https://github.com/bjleatherman/BusShuttle/wiki/Deployment-Documentation) to run it in your
 local environment.
 
-### Reminders
+# Reminders
 * Upon launching the application, the user will be shown any `reminders` that were set.
     * Turing the reminders off will be covered below
     * The user should press the `enter key` to dismiss the reminders and enter the program
@@ -13,7 +13,7 @@ local environment.
 
 ***
 
-### Root Menu
+# Root Menu
 * The user is presented with 3 different options in the root menu and the option to exit the program.
 * The menus can be navigated via the `arrow keys` and the `enter button`
     * `Refuel Options` - Log fuel purchased, view fuel purchase history, edit fuel purchase history
@@ -25,7 +25,7 @@ local environment.
 
 ***
 
-### Refuel Menu
+## Refuel Menu
 * When the user selects `Refuel Options`, they are taken to the refuel menu. Here they are presented with 2 choices and the option to go back
     * `Add Refuel Event` - Log information about a new fuel purchase
     * `All Refuel Events` - View and edit past refuel events

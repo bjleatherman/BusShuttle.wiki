@@ -157,8 +157,13 @@ local environment.
     * `DELETE` - Gives the user the option to delete the current event
     * `Go Back` - Returns the user to the previous menu
 
+![image](https://github.com/user-attachments/assets/133faf22-ec01-4f7f-8e2d-e6e9f856159d)
 
+![image](https://github.com/user-attachments/assets/da109765-4b61-4fe9-8061-d8362a0afb84)
 
+![image](https://github.com/user-attachments/assets/8ff6a838-b161-4c44-b7cd-2a1753266030)
+
+![image](https://github.com/user-attachments/assets/e8362336-9173-4b8a-a83c-f6362b8a9df4)
 
 
 
